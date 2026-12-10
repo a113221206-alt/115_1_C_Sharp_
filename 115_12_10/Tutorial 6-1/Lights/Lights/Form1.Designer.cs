@@ -17,6 +17,7 @@
             {
                 components.Dispose();
             }
+
             base.Dispose(disposing);
         }
 
@@ -40,9 +41,10 @@
             // lightOffPictureBox
             // 
             this.lightOffPictureBox.Image = global::Lights.Properties.Resources.LightOff;
-            this.lightOffPictureBox.Location = new System.Drawing.Point(29, 16);
+            this.lightOffPictureBox.Location = new System.Drawing.Point(45, 25);
+            this.lightOffPictureBox.Margin = new System.Windows.Forms.Padding(5);
             this.lightOffPictureBox.Name = "lightOffPictureBox";
-            this.lightOffPictureBox.Size = new System.Drawing.Size(160, 185);
+            this.lightOffPictureBox.Size = new System.Drawing.Size(260, 300);
             this.lightOffPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.lightOffPictureBox.TabIndex = 1;
             this.lightOffPictureBox.TabStop = false;
@@ -51,59 +53,90 @@
             // lightOnPictureBox
             // 
             this.lightOnPictureBox.Image = global::Lights.Properties.Resources.LightOn;
-            this.lightOnPictureBox.Location = new System.Drawing.Point(29, 16);
+            this.lightOnPictureBox.Location = new System.Drawing.Point(45, 25);
+            this.lightOnPictureBox.Margin = new System.Windows.Forms.Padding(5);
             this.lightOnPictureBox.Name = "lightOnPictureBox";
-            this.lightOnPictureBox.Size = new System.Drawing.Size(160, 185);
+            this.lightOnPictureBox.Size = new System.Drawing.Size(260, 300);
             this.lightOnPictureBox.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.lightOnPictureBox.TabIndex = 0;
             this.lightOnPictureBox.TabStop = false;
+            this.lightOnPictureBox.Click += new System.EventHandler(this.lightOnPictureBox_Click);
             // 
             // lightStateLabel
             // 
-            this.lightStateLabel.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lightStateLabel.Location = new System.Drawing.Point(59, 212);
+            this.lightStateLabel.Font = new System.Drawing.Font(
+                "Microsoft JhengHei",
+                18F,
+                System.Drawing.FontStyle.Bold,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(136)));
+            this.lightStateLabel.Location = new System.Drawing.Point(45, 340);
+            this.lightStateLabel.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
             this.lightStateLabel.Name = "lightStateLabel";
-            this.lightStateLabel.Size = new System.Drawing.Size(100, 21);
+            this.lightStateLabel.Size = new System.Drawing.Size(260, 45);
             this.lightStateLabel.TabIndex = 2;
-            this.lightStateLabel.Text = "ON";
+            this.lightStateLabel.Text = "開啟";
             this.lightStateLabel.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // switchButton
             // 
-            this.switchButton.Location = new System.Drawing.Point(31, 250);
+            this.switchButton.Font = new System.Drawing.Font(
+                "Microsoft JhengHei",
+                18F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(136)));
+            this.switchButton.Location = new System.Drawing.Point(45, 405);
+            this.switchButton.Margin = new System.Windows.Forms.Padding(5);
             this.switchButton.Name = "switchButton";
-            this.switchButton.Size = new System.Drawing.Size(75, 21);
+            this.switchButton.Size = new System.Drawing.Size(125, 55);
             this.switchButton.TabIndex = 3;
-            this.switchButton.Text = "Switch Light";
+            this.switchButton.Text = "切換燈光";
             this.switchButton.UseVisualStyleBackColor = true;
             this.switchButton.Click += new System.EventHandler(this.switchButton_Click);
             // 
             // exitButton
             // 
-            this.exitButton.Location = new System.Drawing.Point(112, 250);
+            this.exitButton.Font = new System.Drawing.Font(
+                "Microsoft JhengHei",
+                18F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(136)));
+            this.exitButton.Location = new System.Drawing.Point(180, 405);
+            this.exitButton.Margin = new System.Windows.Forms.Padding(5);
             this.exitButton.Name = "exitButton";
-            this.exitButton.Size = new System.Drawing.Size(75, 21);
+            this.exitButton.Size = new System.Drawing.Size(125, 55);
             this.exitButton.TabIndex = 4;
-            this.exitButton.Text = "Exit";
+            this.exitButton.Text = "離開";
             this.exitButton.UseVisualStyleBackColor = true;
             this.exitButton.Click += new System.EventHandler(this.exitButton_Click);
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 18F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(218, 284);
+            this.ClientSize = new System.Drawing.Size(350, 490);
             this.Controls.Add(this.lightOnPictureBox);
             this.Controls.Add(this.exitButton);
             this.Controls.Add(this.switchButton);
             this.Controls.Add(this.lightStateLabel);
             this.Controls.Add(this.lightOffPictureBox);
+            this.Font = new System.Drawing.Font(
+                "Microsoft JhengHei",
+                18F,
+                System.Drawing.FontStyle.Regular,
+                System.Drawing.GraphicsUnit.Point,
+                ((byte)(136)));
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Margin = new System.Windows.Forms.Padding(5);
+            this.MaximizeBox = false;
             this.Name = "Form1";
-            this.Text = "Lights";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "燈光控制";
             ((System.ComponentModel.ISupportInitialize)(this.lightOffPictureBox)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.lightOnPictureBox)).EndInit();
             this.ResumeLayout(false);
-
         }
 
         #endregion
